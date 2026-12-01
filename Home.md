@@ -46,3 +46,4 @@ late B to early F stars with strong magnetic fields. Rotation produces variation
 Wayne Bailey - study of line profile variations
 
 <img width="900" height="500" alt="bailey_ap_varn" src="https://github.com/user-attachments/assets/2ab6381c-8083-46fe-9885-130ceed20a75" />
+<figcaption>This is the visible image caption.</figcaption>
